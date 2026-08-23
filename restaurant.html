@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant | Moon Resort</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --night:#0b1226; --ink:#1d2945; --cream:#f2f5fb; --gold:#e0b76a; --mist:#e4eaf5; }
+    body { background:var(--cream); color:var(--ink); font-family:'Manrope',sans-serif; }
+    h1,h2,h3,.navbar-brand { font-family:'DM Serif Display',serif; }
+    .navbar { background:var(--night); padding:1rem 7%; }
+    .navbar-brand,.nav-link { color:#fff!important; } .navbar-brand { font-size:1.65rem; }
+    .nav-link { margin-left:1rem; font-size:.9rem; }
+    .menu-hero { min-height:48vh; display:flex; align-items:center; color:#fff; background:linear-gradient(90deg,rgba(7,13,35,.9),rgba(7,13,35,.3)),url('https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=1800&q=85') center/cover; }
+    .hero-copy { padding:5rem 7%; } .eyebrow { color:#f0c57d; text-transform:uppercase; letter-spacing:.18em; font-size:.72rem; font-weight:700; }
+    .menu-hero h1 { font-size:clamp(3rem,7vw,6rem); line-height:1; margin:1rem 0; } .menu-hero p { max-width:520px; line-height:1.8; color:#edf1e9; }
+    .menu-section { padding:5rem 7%; } .menu-section h2 { font-size:2.8rem; margin:.5rem 0 2rem; }
+    .restaurant-location { background:#fff; } .location-copy { padding:2rem 2rem 2rem 0; } .location-copy h2 { font-size:2.8rem; } .location-map { width:100%; height:320px; border:0; border-radius:3px; box-shadow:0 12px 32px rgba(11,18,38,.12); }
+    .menu-panel { background:#fff; height:100%; border-top:4px solid var(--gold); padding:2rem; box-shadow:0 12px 32px rgba(11,18,38,.1); }
+    .menu-panel img { width:100%; height:220px; object-fit:cover; margin:-2rem -2rem 1.5rem; width:calc(100% + 4rem); }
+    .menu-item { display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1rem 0; border-bottom:1px solid #e7ebf2; }
+    .menu-item:last-child { border-bottom:0; } .menu-item h3 { font-size:1.25rem; margin:0 0 .25rem; } .menu-item p { color:#68748d; font-size:.85rem; margin:0; line-height:1.5; }
+    .menu-item img { width:72px; height:72px; object-fit:cover; border-radius:3px; flex:0 0 72px; order:2; }
+    .menu-item { cursor:pointer; transition:background .2s ease, padding .2s ease; } .menu-item:hover, .menu-item:focus { background:#fff8e9; padding-left:.6rem; padding-right:.6rem; outline:0; }
+    .price { display:inline-block; color:#6f4a0e; background:#fff1c9; border:1px solid #e0b76a; border-radius:3px; font-size:1rem; font-weight:700; line-height:1; padding:.55rem .65rem; white-space:nowrap; }
+    .menu-item .price { order:-1; }
+    .specials { background:var(--mist); } .specials .menu-item .price { box-shadow:0 2px 5px rgba(111,74,14,.12); }
+    .order-list { max-height:220px; overflow:auto; } .order-line { display:flex; justify-content:space-between; padding:.45rem 0; border-bottom:1px solid #e7ebf2; font-size:.9rem; }
+    .payment-option { display:block; border:1px solid #dfe5ef; border-radius:3px; padding:.8rem 1rem; margin-bottom:.6rem; cursor:pointer; }
+    .payment-option:hover { border-color:var(--gold); background:#fffaf0; }
+    footer { background:#070d23; color:#b9c4da; padding:2rem 7%; font-size:.85rem; }
+    @media (max-width:767px) { .menu-section { padding:4rem 7%; } .menu-panel { padding:1.5rem; } .menu-panel img { margin:-1.5rem -1.5rem 1.5rem; width:calc(100% + 3rem); } .nav-link { margin-left:0; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg"><a class="navbar-brand" href="index.html">🌙 Moon Resort</a><button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#nav"><span class="text-white">☰</span></button><div class="collapse navbar-collapse" id="nav"><ul class="navbar-nav ml-auto"><li class="nav-item"><a class="nav-link" href="index.html">Back to resort</a></li><li class="nav-item"><a class="nav-link btn btn-outline-light ml-lg-3 px-4" href="book.html">Book a table</a></li></ul></div></nav>
+  <main>
+    <section class="menu-hero"><div class="hero-copy"><div class="eyebrow">Moon Resort restaurant 🍽️</div><h1>Gather around good food.</h1><p>Fresh local ingredients, comforting favourites and cool drinks served from lunch through late evening.</p></div></section>
+    <section class="menu-section restaurant-location" id="restaurant-location"><div class="row align-items-center"><div class="col-lg-5"><div class="location-copy"><div class="eyebrow">Find the restaurant</div><h2>Dining by the resort.</h2><p>Our restaurant is beside Moon Resort, ready for relaxed lunches, evening meals and cool drinks.</p><a class="btn btn-dark" href="https://www.google.com/maps/search/?api=1&query=Moon+Resort" target="_blank" rel="noopener">Open location 📍</a></div></div><div class="col-lg-7"><iframe class="location-map" src="https://www.google.com/maps?q=Moon+Resort&output=embed" title="Map showing the Moon Resort restaurant location" loading="lazy" allowfullscreen></iframe></div></div></section>
+    <section class="menu-section"><div class="text-center mb-5"><div class="eyebrow">The main menu</div><h2>Something for every table.</h2></div><div class="row"><div class="col-lg-6 mb-4"><article class="menu-panel"><img src="https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=1000&q=85" alt="Colourful fresh vegetarian salad"><h2>Vegetarian</h2><div class="menu-item"><div><h3>Garden harvest bowl</h3><p>Roasted vegetables, greens, herbs and lemon dressing.</p></div><span class="price">₹320</span></div><div class="menu-item"><div><h3>Paneer tikka</h3><p>Charred paneer, peppers and mint chutney.</p></div><span class="price">₹380</span></div><div class="menu-item"><div><h3>Wild mushroom pasta</h3><p>Creamy parmesan sauce with garlic and fresh herbs.</p></div><span class="price">₹420</span></div><div class="menu-item"><div><h3>Margherita flatbread</h3><p>Tomato, basil, mozzarella and olive oil.</p></div><span class="price">₹350</span></div></article></div><div class="col-lg-6 mb-4"><article class="menu-panel"><img src="https://images.unsplash.com/photo-1532550907401-a500c9a57435?auto=format&fit=crop&w=1000&q=85" alt="Grilled non-vegetarian restaurant dish"><h2>Non-vegetarian</h2><div class="menu-item"><div><h3>Butter chicken</h3><p>Tender chicken in a rich tomato and butter gravy.</p></div><span class="price">₹480</span></div><div class="menu-item"><div><h3>Grilled fish fillet</h3><p>Daily catch, seasonal vegetables and herb butter.</p></div><span class="price">₹560</span></div><div class="menu-item"><div><h3>Chicken biryani</h3><p>Fragrant basmati rice, tender chicken and raita.</p></div><span class="price">₹450</span></div><div class="menu-item"><div><h3>Resort mixed grill</h3><p>Grilled chicken, prawns, vegetables and house dip.</p></div><span class="price">₹680</span></div></article></div></div></section>
+    <section class="menu-section specials"><div class="text-center mb-5"><div class="eyebrow">More to enjoy</div><h2>Bright flavours, all day.</h2></div><div class="row"><div class="col-lg-4 mb-4"><article class="menu-panel"><img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=900&q=85" alt="Chinese noodles and stir fry dishes"><h2>Chinese food</h2><div class="menu-item"><div><h3>Veg hakka noodles</h3><p>Wok-tossed noodles, vegetables and spring onion.</p></div><span class="price">₹300</span></div><div class="menu-item"><div><h3>Chicken manchurian</h3><p>Crispy chicken in a tangy house sauce.</p></div><span class="price">₹420</span></div><div class="menu-item"><div><h3>Vegetable spring rolls</h3><p>Golden rolls with sweet chilli dip.</p></div><span class="price">₹260</span></div></article></div><div class="col-lg-4 mb-4"><article class="menu-panel"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=900&q=85" alt="Colourful cold drinks on a restaurant table"><h2>Cold drinks</h2><div class="menu-item"><div><h3>Mango cooler</h3><p>Fresh mango, lime and crushed ice.</p></div><span class="price">₹180</span></div><div class="menu-item"><div><h3>Mint lime soda</h3><p>Bright lime, mint and sparkling soda.</p></div><span class="price">₹140</span></div><div class="menu-item"><div><h3>Berry iced tea</h3><p>Chilled tea, berries and citrus.</p></div><span class="price">₹170</span></div></article></div><div class="col-lg-4 mb-4"><article class="menu-panel"><img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85" alt="Colourful ice cream scoops in a bowl"><h2>Ice creams</h2><div class="menu-item"><div><h3>Classic vanilla</h3><p>Silky vanilla bean ice cream.</p></div><span class="price">₹150</span></div><div class="menu-item"><div><h3>Mango sundae</h3><p>Mango ice cream, fruit and toasted nuts.</p></div><span class="price">₹220</span></div><div class="menu-item"><div><h3>Chocolate brownie scoop</h3><p>Warm brownie with dark chocolate ice cream.</p></div><span class="price">₹250</span></div></article></div></div></section>
+    <section class="menu-section pt-0" id="order"><div class="menu-panel"><div class="d-flex justify-content-between align-items-center"><div><div class="eyebrow">Your selection</div><h2 class="mb-2">Food order</h2></div><span class="badge badge-warning p-2" id="orderCount">0 items</span></div><div class="order-list mt-3" id="orderList"><p class="text-muted mb-0">Click a menu price or dish to add food to your order.</p></div><div class="d-flex justify-content-between align-items-center mt-4"><strong>Total</strong><strong class="price" id="orderTotal">₹0</strong></div><button class="btn btn-dark mt-3" type="button" data-toggle="modal" data-target="#orderModal">Buy order</button></div></section>
+  </main>
+  <div class="modal fade" id="orderModal" tabindex="-1" role="dialog" aria-labelledby="orderModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="orderModalTitle">Add food order</h2><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body"><img class="img-fluid rounded mb-3" id="foodPreview" src="" alt="Selected food"><h3 id="foodName"></h3><p id="foodDescription" class="text-muted"></p><strong class="price" id="foodPrice"></strong></div><div class="modal-footer"><button type="button" class="btn btn-outline-secondary" data-dismiss="modal">Cancel</button><button type="button" class="btn btn-dark" id="addOrderButton">Add to order</button></div></div></div></div>
+  <div class="modal fade" id="paymentModal" tabindex="-1" role="dialog" aria-labelledby="paymentModalTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered" role="document"><div class="modal-content"><div class="modal-header"><h2 class="modal-title" id="paymentModalTitle">Place your order</h2><button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button></div><div class="modal-body"><p class="text-muted">Your order is ready. Choose a payment method.</p><div id="paymentOrderList" class="order-list mb-3"></div><div class="d-flex justify-content-between mb-3"><strong>Total to pay</strong><strong class="price" id="paymentTotal">₹0</strong></div><label class="payment-option"><input type="radio" name="paymentMethod" value="Cash" checked> Cash</label><label class="payment-option"><input type="radio" name="paymentMethod" value="PhonePe"> PhonePe</label><label class="payment-option"><input type="radio" name="paymentMethod" value="Google Pay"> Google Pay</label><div id="placedMessage" class="alert alert-success mb-0 d-none" role="status"></div></div><div class="modal-footer"><button type="button" class="btn btn-dark" id="placeOrderButton">Place order</button></div></div></div></div>
+  <footer><span>Moon Resort</span><span class="float-right">Dinner tastes better by the water.</span></footer>
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script><script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@4.0.0/dist/js/bootstrap.min.js"></script>
+  <script>
+    const order = [];
+    const foodImages = {
+      'Garden harvest bowl': 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=500&q=85',
+      'Paneer tikka': 'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=500&q=85',
+      'Wild mushroom pasta': 'https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=500&q=85',
+      'Margherita flatbread': 'https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=500&q=85',
+      'Butter chicken': 'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=500&q=85',
+      'Grilled fish fillet': 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=500&q=85',
+      'Chicken biryani': 'https://images.unsplash.com/photo-1563379926898-05f4575a45d8?auto=format&fit=crop&w=500&q=85',
+      'Resort mixed grill': 'https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=500&q=85',
+      'Veg hakka noodles': 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=500&q=85',
+      'Manchurian noodles': 'https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=500&q=85',
+      'Chicken manchurian': 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=500&q=85',
+      'Mango cooler': 'https://images.unsplash.com/photo-1546173159-315724a31696?auto=format&fit=crop&w=500&q=85',
+      'Mint lime soda': 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=500&q=85',
+      'Berry iced tea': 'https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=85',
+      'Classic vanilla': 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=85',
+      'Mango sundae': 'https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=500&q=85',
+      'Chocolate brownie scoop': 'https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=500&q=85'
+    };
+    let selectedFood = null;
+    const chinesePanel = Array.from(document.querySelectorAll('.menu-panel')).find(function (panel) { return panel.querySelector('h2').textContent === 'Chinese food'; });
+    chinesePanel.querySelector('img').src = 'https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=900&q=85';
+    chinesePanel.querySelector('img').alt = 'Chinese noodles, manchurian and spring rolls';
+    Array.from(chinesePanel.querySelectorAll('.menu-item')).filter(function (item) { return ['Chicken manchurian', 'Vegetable spring rolls'].includes(item.querySelector('h3').textContent); }).forEach(function (item) { item.remove(); });
+    const manchurianNoodles = document.createElement('div');
+    manchurianNoodles.className = 'menu-item';
+    manchurianNoodles.innerHTML = '<div><h3>Manchurian noodles</h3><p>Spicy wok noodles tossed with vegetables and manchurian sauce.</p></div><span class="price">₹360</span>';
+    chinesePanel.querySelector('.menu-item').after(manchurianNoodles);
+    document.querySelectorAll('.menu-item').forEach(function (item) {
+      const name = item.querySelector('h3').textContent;
+      if (foodImages[name]) {
+        const image = document.createElement('img');
+        image.src = foodImages[name];
+        image.alt = name;
+        item.appendChild(image);
+      }
+      item.setAttribute('tabindex', '0');
+      item.addEventListener('click', openFoodOrder);
+      item.addEventListener('keydown', function (event) { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); openFoodOrder.call(item); } });
+    });
+    function openFoodOrder() {
+      const panel = this.closest('.menu-panel');
+      const itemImage = this.querySelector('img');
+      selectedFood = { name: this.querySelector('h3').textContent, description: this.querySelector('p').textContent, price: this.querySelector('.price').textContent, image: itemImage ? itemImage.src : panel.querySelector('img').src };
+      document.getElementById('foodPreview').src = selectedFood.image;
+      document.getElementById('foodName').textContent = selectedFood.name;
+      document.getElementById('foodDescription').textContent = selectedFood.description;
+      document.getElementById('foodPrice').textContent = selectedFood.price;
+      $('#orderModal').modal('show');
+    }
+    document.getElementById('addOrderButton').addEventListener('click', function () {
+      order.push(selectedFood);
+      renderOrder();
+      $('#orderModal').modal('hide');
+    });
+    document.querySelector('[data-target="#orderModal"]').addEventListener('click', function (event) {
+      event.preventDefault();
+      event.stopPropagation();
+      renderOrder();
+      $('#paymentModal').modal('show');
+    });
+    document.getElementById('placeOrderButton').addEventListener('click', function () {
+      if (!order.length) {
+        document.getElementById('placedMessage').textContent = 'Please add food to your order first.';
+        document.getElementById('placedMessage').classList.remove('d-none');
+        return;
+      }
+      const paymentMethod = document.querySelector('input[name="paymentMethod"]:checked').value;
+      document.getElementById('placedMessage').textContent = 'Order placed successfully. Payment method: ' + paymentMethod + '.';
+      document.getElementById('placedMessage').classList.remove('d-none');
+    });
+    function renderOrder() {
+      const list = document.getElementById('orderList');
+      list.innerHTML = order.map(function (food) { return '<div class="order-line"><span>' + food.name + '</span><strong>' + food.price + '</strong></div>'; }).join('');
+      document.getElementById('paymentOrderList').innerHTML = list.innerHTML || '<p class="text-muted mb-0">No food added yet.</p>';
+      document.getElementById('orderCount').textContent = order.length + (order.length === 1 ? ' item' : ' items');
+      const total = order.reduce(function (sum, food) { return sum + Number(food.price.replace(/[^0-9]/g, '')); }, 0);
+      document.getElementById('orderTotal').textContent = '₹' + total;
+      document.getElementById('paymentTotal').textContent = '₹' + total;
+    }
+  </script>
+</body>
+</html>
